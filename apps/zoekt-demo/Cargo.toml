@@ -1,0 +1,28 @@
+[package]
+name = "zoekt-demo-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+axum.workspace = true
+clap.workspace = true
+serde.workspace = true
+tempfile.workspace = true
+tokio.workspace = true
+zoekt-core = { path = "../../crates/zoekt-core" }
+zoekt-git = { path = "../../crates/zoekt-git" }
+zoekt-index = { path = "../../crates/zoekt-index" }
+zoekt-query = { path = "../../crates/zoekt-query" }
+zoekt-search = { path = "../../crates/zoekt-search" }
+zoekt-web = { path = "../../crates/zoekt-web" }
+zoekt-web-ui = { path = "../../crates/zoekt-web-ui" }
+
+[dev-dependencies]
+serde_json.workspace = true
+tower.workspace = true
+
+[[bin]]
+name = "zoekt-demo"
+path = "src/main.rs"

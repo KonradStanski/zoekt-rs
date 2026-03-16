@@ -1,0 +1,20 @@
+[package]
+name = "zoekt-search"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+rayon.workspace = true
+zoekt-core = { path = "../zoekt-core" }
+zoekt-index = { path = "../zoekt-index" }
+zoekt-query = { path = "../zoekt-query" }
+
+[dev-dependencies]
+criterion.workspace = true
+tempfile.workspace = true
+
+[[bench]]
+name = "directory"
+harness = false

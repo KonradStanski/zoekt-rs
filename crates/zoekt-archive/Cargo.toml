@@ -1,0 +1,19 @@
+[package]
+name = "zoekt-archive"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+flate2.workspace = true
+tar.workspace = true
+zip.workspace = true
+zoekt-core = { path = "../zoekt-core" }
+zoekt-index = { path = "../zoekt-index" }
+
+[dev-dependencies]
+tempfile.workspace = true
+zoekt-core = { path = "../zoekt-core" }
+zoekt-query = { path = "../zoekt-query" }
+

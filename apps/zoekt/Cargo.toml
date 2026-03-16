@@ -1,0 +1,18 @@
+[package]
+name = "zoekt"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+zoekt-core = { path = "../../crates/zoekt-core" }
+zoekt-git = { path = "../../crates/zoekt-git" }
+zoekt-index = { path = "../../crates/zoekt-index" }
+zoekt-query = { path = "../../crates/zoekt-query" }
+zoekt-search = { path = "../../crates/zoekt-search" }
+
+[dev-dependencies]
+tempfile.workspace = true

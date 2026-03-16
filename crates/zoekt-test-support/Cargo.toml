@@ -1,0 +1,10 @@
+[package]
+name = "zoekt-test-support"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+zoekt-core = { path = "../zoekt-core" }
+zoekt-index = { path = "../zoekt-index" }
+

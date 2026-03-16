@@ -1,0 +1,16 @@
+[package]
+name = "zoekt-archive-index-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+zoekt-archive = { path = "../../crates/zoekt-archive" }
+zoekt-index = { path = "../../crates/zoekt-index" }
+
+[[bin]]
+name = "zoekt-archive-index"
+path = "src/main.rs"
+

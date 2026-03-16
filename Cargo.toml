@@ -1,0 +1,53 @@
+[workspace]
+members = [
+    "apps/zoekt-archive-index",
+    "apps/zoekt-demo",
+    "apps/zoekt",
+    "apps/zoekt-git-index",
+    "apps/zoekt-index",
+    "apps/zoekt-webserver",
+    "crates/zoekt-archive",
+    "crates/zoekt-core",
+    "crates/zoekt-git",
+    "crates/zoekt-index",
+    "crates/zoekt-languages",
+    "crates/zoekt-query",
+    "crates/zoekt-search",
+    "crates/zoekt-test-support",
+    "crates/zoekt-web",
+    "crates/zoekt-web-ui",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+authors = ["OpenAI Codex"]
+repository = "https://github.com/sourcegraph/zoekt"
+
+[workspace.dependencies]
+anyhow = "1.0.100"
+axum = { version = "0.8.4", features = ["json"] }
+clap = { version = "4.5.40", features = ["derive"] }
+criterion = { version = "0.7.0", features = ["html_reports"] }
+flate2 = "1.1.5"
+gix = { version = "0.80.0", default-features = false, features = ["revision", "status", "worktree-mutation", "blocking-network-client"] }
+ignore = "0.4.24"
+linguist = "0.1.9"
+memmap2 = "0.9.10"
+parking_lot = "0.12.4"
+rayon = "1.11.0"
+regex = "1.12.2"
+regex-automata = "0.4.14"
+regex-syntax = "0.8.8"
+roaring = "0.11.3"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+tar = "0.4.44"
+tempfile = "3.23.0"
+thiserror = "2.0.17"
+tokio = { version = "1.47.1", features = ["macros", "rt-multi-thread", "signal"] }
+tower = "0.5.2"
+walkdir = "2.5.0"
+zip = "4.6.1"

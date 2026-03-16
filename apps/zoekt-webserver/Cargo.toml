@@ -1,0 +1,22 @@
+[package]
+name = "zoekt-webserver-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+axum.workspace = true
+clap.workspace = true
+tokio.workspace = true
+zoekt-git = { path = "../../crates/zoekt-git" }
+zoekt-index = { path = "../../crates/zoekt-index" }
+zoekt-search = { path = "../../crates/zoekt-search" }
+zoekt-web = { path = "../../crates/zoekt-web" }
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[[bin]]
+name = "zoekt-webserver"
+path = "src/main.rs"

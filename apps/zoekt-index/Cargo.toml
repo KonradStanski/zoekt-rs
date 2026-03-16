@@ -1,0 +1,15 @@
+[package]
+name = "zoekt-index-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+zoekt-index = { path = "../../crates/zoekt-index" }
+
+[[bin]]
+name = "zoekt-index"
+path = "src/main.rs"

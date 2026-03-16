@@ -1,0 +1,9 @@
+[package]
+name = "zoekt-languages"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+linguist.workspace = true
+

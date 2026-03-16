@@ -1,0 +1,16 @@
+[package]
+name = "zoekt-git-index-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+zoekt-git = { path = "../../crates/zoekt-git" }
+zoekt-index = { path = "../../crates/zoekt-index" }
+
+[[bin]]
+name = "zoekt-git-index"
+path = "src/main.rs"

@@ -1,0 +1,19 @@
+[package]
+name = "zoekt-web"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+axum.workspace = true
+serde.workspace = true
+tokio.workspace = true
+zoekt-core = { path = "../zoekt-core" }
+zoekt-query = { path = "../zoekt-query" }
+zoekt-search = { path = "../zoekt-search" }
+
+[dev-dependencies]
+serde_json.workspace = true
+tower.workspace = true
+zoekt-index = { path = "../zoekt-index" }
